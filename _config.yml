@@ -1,0 +1,5 @@
+# Site settings for the "About this project" page (about.md).
+# You do not need to edit this file.
+exclude:
+  - README.md
+  - LICENSE
