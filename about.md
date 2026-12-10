@@ -8,7 +8,6 @@ title: About this project
 ## Research question
 
 _What questions does your project seek to answer, why, and how?_ 
-Work in progress {% still writing this section
 
 ## Data and sources
 
